@@ -30,6 +30,7 @@ This repository accompanies our recent work, "A Survey of Reinforcement Learning
 + **Preference-Guided Refactored Tuning for Retrieval Augmented Code Generation** (2024), ASE, Gao, Xinyu, Xiong, Yun, Wang, Deze, Guan, Zhenhan, Shi, Zejian, Wang, Haofen, Li, Shanshan.
 + **Quarl: A Learning-Based Quantum Circuit Optimizer** (2024), OOPSLA, Li, Zikun, Peng, Jinjun, Mei, Yixuan, Lin, Sina, Wu, Yi, Padon, Oded, Jia, Zhihao.
 + **RLCoder: Reinforcement Learning for Repository-Level Code Completion** (2025), ICSE, Wang, Yanlin and Wang, Yanli and Guo, Daya and Chen, Jiachi and Zhang, Ruikai and Ma, Yuchi and Zheng, Zibin.
++ **RLTF: Reinforcement Learning from Unit Test Feedback** (2023), TMLR, Liu, Jiate, Zhu, Yiqin, Xiao, Kaiwen, Fu, Qiang, Han, Xiao, Yang, Wei, Ye, Deheng.
 + **Reinforcement-Learning-Guided Source Code Summarization Using Hierarchical Attention** (2022), TSE, Wang, Wenhua Zhang, Yuqun Sui, Yulei Wan, Yao Zhao, Zhou Wu, Jian Yu, Philip S. Xu, Guandong.
 + **ScaRLib: Towards a hybrid toolchain for aggregate computing and many-agent reinforcement learning** (2024), SCP, Domini, D. Cavallari, F. Aguzzi, G. Viroli, M..
 + **Stochastic energy optimization for mobile GPS applications** (2018), FSE, Canino, Anthony, Liu, Yu David, Masuhara, Hidehiko.
